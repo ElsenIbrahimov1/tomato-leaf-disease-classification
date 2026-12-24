@@ -1,0 +1,9 @@
+torch
+torchvision
+torchmetrics
+tensorboard>=2.18
+scikit-learn
+numpy
+matplotlib
+pillow
+tqdm
